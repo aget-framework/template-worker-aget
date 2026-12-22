@@ -1,7 +1,7 @@
 # Worker Template Mission
 
 **Template**: template-worker-aget
-**Version**: 3.39.1
+**Version**: 3.40.0
 **Date**: 2025-12-27
 
 ---
