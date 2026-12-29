@@ -1,7 +1,7 @@
 # Agent Configuration - AGET CLI Agent Template
 
-@aget-version: 3.41.0
-@aget-canonical-specs: https://github.com/aget-framework/aget/tree/v3.41.0/specs — reliance-only conformance (D-1, 2026-07-04): this template runs the version's features; specs are canonical-referenced, not copied locally
+@aget-version: 3.41.1
+@aget-canonical-specs: https://github.com/aget-framework/aget/tree/v3.41.1/specs — reliance-only conformance (D-1, 2026-07-04): this template runs the version's features; specs are canonical-referenced, not copied locally
 
 ## Agent Compatibility
 This configuration follows the AGENTS.md open-source standard for universal agent configuration.
@@ -273,7 +273,7 @@ Ready for work.
 ### Wind Down Protocol
 When user says "wind down" or "save work":
 - Commit only the files the user staged with `git add`; everything else stays on this computer only: name it
-- Create session notes in `sessions/SESSION_YYYY-MM-DD.md` (if session metadata enabled)
+- Write `sessions/SESSION_YYYY-MM-DD.md` (if enabled); open steps: `## Pending Work` bullets
 - Create checkpoint if needed in `.aget/checkpoints/CHECKPOINT_*.md`
 - Show completion
 
